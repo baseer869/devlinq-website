@@ -14,6 +14,7 @@ python3 -m http.server 8080
 - `assets/css/style.css`: styles; colours and fonts are set at the top
 - `assets/js/main.js`: menus, slider, scroll effects
 - `assets/img/`: logo, favicon and photos
+- `brand/`: logo files (SVG/PNG, app icon, favicons, social image) and usage notes
 
 ## Before going live
 

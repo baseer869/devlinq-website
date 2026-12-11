@@ -106,7 +106,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hdr.solid, .hdr.menu-open { background: var(--dark); border-bottom-color: var(--dark-line); }
 .hdr-in { height: var(--hdr); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; flex: none; }
-.brand img { width: 36px; height: 30px; }
+.brand img { width: 37px; height: 28px; }
 .brand span { font: 600 19px/1 var(--brand); letter-spacing: .14em; }
 .nav { display: flex; align-items: center; gap: 30px; font-size: 15px; }
 .nav > a, .dd > button {
@@ -248,7 +248,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .pr-feature { margin-top: clamp(56px, 6vw, 80px); padding-block: 44px 64px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .pr-head { display: flex; align-items: center; gap: 14px; }
 .pr-av { width: 44px; height: 44px; border-radius: 6px; background: var(--dark); display: grid; place-items: center; flex: none; }
-.pr-av img { width: 28px; height: 23px; }
+.pr-av img { width: 30px; height: 23px; }
 .pr-head b { display: block; font-weight: 600; font-size: 15px; }
 .pr-head .mono { color: var(--faint); margin-top: 6px; display: block; }
 .pr-quote { margin-top: 26px; font-size: 17px; line-height: 1.6; color: var(--muted); max-width: 700px; }
@@ -363,7 +363,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .float { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: flex; align-items: center; gap: 12px; }
 .chat { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 12px; background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px -18px rgba(20, 24, 29, .35); }
 .chat-av { width: 36px; height: 36px; border-radius: 50%; background: var(--dark); display: grid; place-items: center; flex: none; }
-.chat-av img { width: 22px; height: 18px; }
+.chat-av img { width: 24px; height: 18px; }
 .chat b { display: block; font-size: 14px; font-weight: 600; }
 .chat small { display: block; font-size: 12px; color: var(--faint); }
 .chat .btn { min-height: 42px; padding: 0 18px; font-size: 14px; }
